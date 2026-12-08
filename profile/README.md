@@ -1,6 +1,6 @@
 # Nodrail: the open control plane for AI coding agents
 
-Declare how your AI coding agents work as objects in one `nodrail.yaml`: agents, teams, skills, connections, the data they record (receipts, evidence, memory), keys, checks, rules, gates, budgets and the jobs that start them. `nodrail plan` shows what would change, `nodrail apply` sets it up on Claude Code, Codex and Copilot (preview), the hook enforces it on every tool call, and every run is recorded. Run the server yourself or use Nodrail Cloud.
+Declare how your AI coding agents work as objects in files you commit (`nodrail.yaml` and the resource and rule files it imports): agents, teams, skills, connections, the data they record (your own shapes, receipts, evidence), keys, checks, rules, gates, budgets and the jobs that start them. The `nodrail` CLI shows the plan and applies it to Claude Code, Codex and Copilot (preview); the hook it installs enforces it on every tool call and records every run. No daemon runs on your machine. Run the server yourself or use Nodrail Cloud.
 
 | If you want to…                                   | Start here                                                                                      |
 | ------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
