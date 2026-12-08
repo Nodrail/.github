@@ -1,12 +1,14 @@
-# Agent Policy Format
+# Nodrail: the open control plane for AI coding agents
 
-APF is an open YAML format for AI agent permissions, maintained by Nodrail. Keep rules alongside your code and test what an agent may do before wiring the decision into its tool calls.
+Declare how your AI coding agents work as objects in one `nodrail.yaml`: agents, teams, skills, connections, the data they record (receipts, evidence, memory), keys, checks, rules, gates, budgets and the jobs that start them. `nodrail plan` shows what would change, `nodrail apply` sets it up on Claude Code, Codex and Copilot (preview), the hook enforces it on every tool call, and every run is recorded. Run the server yourself or use Nodrail Cloud.
 
-| If you want to…                                           | Start here                                                                                                                        |
-| --------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- |
-| Try a policy locally and connect it to Claude Code        | [Local quickstart](https://nodrail.com/docs/quickstart)                                                                           |
-| Use the evaluator in your own harness                     | [Library guide](https://nodrail.com/docs/library)                                                                                 |
-| Implement compatible policy decisions                     | [Evaluator test cases](https://github.com/Nodrail/nodrail-js/blob/main/packages/policy-engine/tests/fixtures/conformance-v1.json) |
-| Connect Claude Code or Codex to shared workspace policies | [Cloud plugins](https://github.com/Nodrail/agent-plugins)                                                                         |
+| If you want to…                                   | Start here                                                                                      |
+| ------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
+| Understand the model                              | [How Nodrail works](https://github.com/Nodrail/nodrail/blob/main/packages/cli/docs/concepts.md) |
+| See every object you can declare, with examples   | [Objects reference](https://github.com/Nodrail/nodrail/tree/main/packages/cli/docs/objects)     |
+| Set up a project on Claude Code, Codex or Copilot | [Get started](https://nodrail.com/docs/get-started)                                             |
+| Start agents on GitHub events or a schedule       | [Jobs](https://github.com/Nodrail/nodrail/blob/main/packages/cli/docs/jobs.md)                  |
+| Run the server yourself                           | [Self-hosting](https://nodrail.com/docs/self-hosting)                                           |
+| Connect Claude Code or Codex to a workspace       | [Agent plugins](https://github.com/Nodrail/agent-plugins)                                       |
 
-The [engine and TypeScript client](https://github.com/Nodrail/nodrail-js) are available under Apache-2.0. [Nodrail Cloud](https://nodrail.com/pricing) provides shared approvals and decision history for teams. See each repository’s `SECURITY.md` for private vulnerability reporting.
+Everything is open source under Apache-2.0 in [Nodrail/nodrail](https://github.com/Nodrail/nodrail): the CLI, the engine, the hook and the server. [Nodrail Cloud](https://nodrail.com/pricing) runs that server for you. See each repository's `SECURITY.md` for private vulnerability reporting.
